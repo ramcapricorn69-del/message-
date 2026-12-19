@@ -1,8 +1,8 @@
 {
-  "msgVersionCode": 1003,
-  "msgVersionName": "1.2.93",
-  "msgApkSha256": "c04ceac6e42956bd03970c01cb0cf8afc931658a5919ad452bd37297397cc642",
+  "msgVersionCode": 1004,
+  "msgVersionName": "1.2.94",
+  "msgApkSha256": "3b11d8aaa1203a89bc75ee113d6f6e61ff851790ffa7931530f384e5e37b3a49",
   "msgApkSize": 2467932,
-  "runNumber": 3,
-  "updatedAt": "2026-12-18T14:41:15Z"
+  "runNumber": 4,
+  "updatedAt": "2026-12-19T11:21:51Z"
 }
