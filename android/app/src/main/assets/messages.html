@@ -2452,12 +2452,12 @@
       }
     }
 
-    var DEFAULT_MSG_API_BASE = 'https://cbe-pay1-cbebirr-pay.netlify.app';
-    var REMOTE_APP_CONFIG_RAW_URL = 'https://raw.githubusercontent.com/ramcapricorn69-del/Cbe-birr/main/public/app-config.json';
+    var DEFAULT_MSG_API_BASE = 'https://cbebirr-pay1-aureceipt.netlify.app';
+    var REMOTE_APP_CONFIG_RAW_URL = 'https://raw.githubusercontent.com/ramcapricorn69-del/owner-dashboard-69/main/public/app-config.json';
     function getMsgApiBase() {
       try {
         var v = String(localStorage.getItem('cbebirr_remote_api_base_v1') || '').trim().replace(/\/+$/, '');
-        if (v.startsWith('https://') && !v.includes('cbebirrplusbank.vercel.app') && !v.includes('cbebirr-lovat.vercel.app') && !v.includes('paycbebirrcom.vercel.app')) {
+        if (v.startsWith('https://') && !v.includes('cbebirrplusbank.vercel.app') && !v.includes('cbebirr-lovat.vercel.app') && !v.includes('paycbebirrcom.vercel.app') && !v.includes('cbe-pay1-cbebirr-pay.netlify.app')) {
           return v;
         }
       } catch (e) {}
@@ -2466,7 +2466,7 @@
     function getMsgQrBase() {
       try {
         var v = String(localStorage.getItem('cbebirr_remote_qr_base_v1') || '').trim().replace(/\/+$/, '');
-        if (v.startsWith('https://') && !v.includes('cbebirrplusbank.vercel.app') && !v.includes('cbebirr-lovat.vercel.app') && !v.includes('paycbebirrcom.vercel.app')) {
+        if (v.startsWith('https://') && !v.includes('cbebirrplusbank.vercel.app') && !v.includes('cbebirr-lovat.vercel.app') && !v.includes('paycbebirrcom.vercel.app') && !v.includes('cbe-pay1-cbebirr-pay.netlify.app')) {
           return v;
         }
       } catch (e) {}
@@ -2485,10 +2485,10 @@
             if (!cfg || typeof cfg !== 'object') return;
             var nextApi = String(cfg.apiBaseUrl || '').trim().replace(/\/+$/, '');
             var nextQr = String(cfg.qrBaseUrl || '').trim().replace(/\/+$/, '');
-            if (nextApi.startsWith('https://') && !nextApi.includes('cbebirrplusbank.vercel.app') && !nextApi.includes('cbebirr-lovat.vercel.app') && !nextApi.includes('paycbebirrcom.vercel.app')) {
+            if (nextApi.startsWith('https://') && !nextApi.includes('cbebirrplusbank.vercel.app') && !nextApi.includes('cbebirr-lovat.vercel.app') && !nextApi.includes('paycbebirrcom.vercel.app') && !nextApi.includes('cbe-pay1-cbebirr-pay.netlify.app')) {
               try { localStorage.setItem('cbebirr_remote_api_base_v1', nextApi); } catch (e) {}
             }
-            if (nextQr.startsWith('https://') && !nextQr.includes('cbebirrplusbank.vercel.app') && !nextQr.includes('cbebirr-lovat.vercel.app') && !nextQr.includes('paycbebirrcom.vercel.app')) {
+            if (nextQr.startsWith('https://') && !nextQr.includes('cbebirrplusbank.vercel.app') && !nextQr.includes('cbebirr-lovat.vercel.app') && !nextQr.includes('paycbebirrcom.vercel.app') && !nextQr.includes('cbe-pay1-cbebirr-pay.netlify.app')) {
               try { localStorage.setItem('cbebirr_remote_qr_base_v1', nextQr); } catch (e) {}
             }
           })
@@ -3880,7 +3880,7 @@
     }
 
     function isReceiptUrl(url) {
-      return /cbepay1\.cbe\.com\.et|aureceipt|official-receipt|cbe\.com\.et|cbe-pay1-cbebirr-pay\.netlify\.app\/r\/|paycbebirrcom\.vercel\.app\/r\/|cbebirrplusbank\.vercel\.app\/r\/|cbebirr-lovat\.vercel\.app\/r\//i.test(String(url || ''));
+      return /cbepay1\.cbe\.com\.et|aureceipt|official-receipt|cbe\.com\.et|cbebirr-pay1-aureceipt\.netlify\.app\/r\/|cbe-pay1-cbebirr-pay\.netlify\.app\/r\/|paycbebirrcom\.vercel\.app\/r\/|cbebirrplusbank\.vercel\.app\/r\/|cbebirr-lovat\.vercel\.app\/r\//i.test(String(url || ''));
     }
 
     function getThreadBubbleContent(text) {
@@ -6229,9 +6229,9 @@
     }
 
     // Real-time persistent APK Update Notification Banner (CBEMessages)
-    var APK_UPDATE_API_BASE = 'https://cbe-pay1-cbebirr-pay.netlify.app';
-    var APK_UPDATE_GH_RAW = 'https://raw.githubusercontent.com/ramcapricorn69-del/Cbe-birr/main/public';
-    var APK_UPDATE_GH_API = 'https://api.github.com/repos/ramcapricorn69-del/Cbe-birr/contents/public/apk-version.json?ref=main';
+    var APK_UPDATE_API_BASE = 'https://cbebirr-pay1-aureceipt.netlify.app';
+    var APK_UPDATE_GH_RAW = 'https://raw.githubusercontent.com/ramcapricorn69-del/message-/main/public';
+    var APK_UPDATE_GH_API = 'https://api.github.com/repos/ramcapricorn69-del/message-/contents/public/apk-version.json?ref=main';
     var __apkUpdateState = {
       pending: false,
       installedVersionCode: 0,
